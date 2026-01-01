@@ -1,0 +1,43 @@
+# BB10 DevOps Toolkit .gitignore
+
+# Backup files
+*.backup
+*.bak
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Database files (local SQLite databases)
+*.db
+*.sqlite
+*.sqlite3
+
+# Log files
+*.log
+
+# SSH keys and sensitive files
+.ssh/
+*key*
+*secret*
+
+# macOS files
+.DS_Store
+._*
+
+# Node modules (if any)
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
+.vscode/
+.idea/
+
+# Build artifacts
+dist/
+build/
